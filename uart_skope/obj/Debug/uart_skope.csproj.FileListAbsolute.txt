@@ -1,0 +1,11 @@
+Y:\gamadew\projekts\uart_skope\uart_skope\uart_skope\bin\Debug\uart_skope.exe.config
+Y:\gamadew\projekts\uart_skope\uart_skope\uart_skope\bin\Debug\uart_skope.exe
+Y:\gamadew\projekts\uart_skope\uart_skope\uart_skope\bin\Debug\uart_skope.pdb
+Y:\gamadew\projekts\uart_skope\uart_skope\uart_skope\obj\Debug\uart_skope.csproj.AssemblyReference.cache
+Y:\gamadew\projekts\uart_skope\uart_skope\uart_skope\obj\Debug\uart_skope.Form1.resources
+Y:\gamadew\projekts\uart_skope\uart_skope\uart_skope\obj\Debug\uart_skope.Properties.Resources.resources
+Y:\gamadew\projekts\uart_skope\uart_skope\uart_skope\obj\Debug\uart_skope.csproj.GenerateResource.cache
+Y:\gamadew\projekts\uart_skope\uart_skope\uart_skope\obj\Debug\uart_skope.csproj.CoreCompileInputs.cache
+Y:\gamadew\projekts\uart_skope\uart_skope\uart_skope\obj\Debug\uart_skope.exe
+Y:\gamadew\projekts\uart_skope\uart_skope\uart_skope\obj\Debug\uart_skope.pdb
+Y:\gamadew\projekts\uart_skope\uart_skope\uart_skope\obj\Debug\uart_skope.exe.config

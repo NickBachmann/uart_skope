@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "uart_skope", "uart_skope\uart_skope.csproj", "{972E8C92-116B-4073-A420-B6FF77DC88B6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{972E8C92-116B-4073-A420-B6FF77DC88B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{972E8C92-116B-4073-A420-B6FF77DC88B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{972E8C92-116B-4073-A420-B6FF77DC88B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{972E8C92-116B-4073-A420-B6FF77DC88B6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD95BAB5-73D1-4DA4-8C5A-E5D4F22741A6}
+	EndGlobalSection
+EndGlobal
